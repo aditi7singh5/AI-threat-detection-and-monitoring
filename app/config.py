@@ -7,7 +7,7 @@ class Settings:
     
     # Anomaly Detection Parameters
     ANOMALY_SCORE_THRESHOLD: float = 72.0  # Events with score > 72 trigger ML alert
-    ML_CONTAMINATION: float = 0.05         # Expected proportion of anomalies (5%)
+    ML_CONTAMINATION: float = 0.3          # Expected proportion of anomalies (30%)
     
     # Threat Rules Sensitivity
     EXCESSIVE_TOKEN_THRESHOLD: int = 40000 # Single prompt token count

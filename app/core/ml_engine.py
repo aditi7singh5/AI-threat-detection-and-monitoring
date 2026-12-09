@@ -48,7 +48,7 @@ class MLEngine:
     def _init_baseline_model(self):
         """Train IsolationForest on synthetic normal baseline vectors."""
         baseline_samples = []
-        for _ in range(200):
+        for _ in range(500):
             # Normal routine cloud traffic
             bytes_val = float(np.random.exponential(scale=15000))
             tokens_val = float(np.random.randint(50, 1500))
